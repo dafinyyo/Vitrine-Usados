@@ -1,8 +1,3 @@
-
-// ============================================================
-// CONEXÃO COM O SUPABASE
-// ============================================================
-
 const SUPABASE_URL = "https://hwpohrsxdvfqulffdsau.supabase.co";
 
 const SUPABASE_ANON_KEY = "sb_publishable_GV16uWGtXrN8cqU-iANX8Q_yatJbH9S";
